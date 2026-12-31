@@ -1,0 +1,115 @@
+:root{
+  --ink:#0a0a0a; --blue:#0071e3; --blue-dark:#0060c9;
+  --gray:#6e6e73; --line:#e8e8ed; --bg:#fff; --soft:#f5f5f7;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+  background:var(--bg); color:var(--ink); line-height:1.6;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{
+  position:sticky;top:0;z-index:10;
+  background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid var(--line);
+}
+nav .wrap{display:flex;align-items:center;gap:28px;height:52px}
+nav .brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:700;font-size:16px}
+nav .brand:hover{text-decoration:none}
+nav .brand img{width:26px;height:26px;border-radius:6px}
+nav .links{margin-left:auto;display:flex;gap:26px;font-size:14px}
+nav .links a{color:var(--ink)}
+nav .links a:hover{color:var(--blue);text-decoration:none}
+
+/* hero */
+.hero{text-align:center;padding:96px 24px 72px}
+.hero img.avatar{width:112px;height:112px;border-radius:26px;box-shadow:0 12px 40px rgba(0,0,0,.10)}
+.hero h1{font-size:64px;font-weight:800;letter-spacing:-.02em;line-height:1.08;margin-top:34px}
+.hero .motto{font-size:24px;color:var(--blue);font-weight:600;margin-top:16px}
+.hero .dream{font-size:18px;color:var(--gray);margin-top:14px}
+.hero .cta{margin-top:40px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:13px 28px;border-radius:980px;font-size:16px;font-weight:600;
+  background:var(--blue);color:#fff;transition:background .2s;
+}
+.btn:hover{background:var(--blue-dark);text-decoration:none}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.btn.ghost:hover{background:#ececf0}
+.hero .note{font-size:13px;color:var(--gray);margin-top:18px}
+
+/* sections */
+section{padding:64px 0}
+section + section{border-top:1px solid var(--line)}
+h2.sec{font-size:36px;font-weight:800;letter-spacing:-.015em;margin-bottom:8px}
+p.sec-sub{color:var(--gray);font-size:17px;margin-bottom:36px}
+
+/* download cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--soft);border-radius:20px;padding:30px}
+.card .tag{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:.08em}
+.card h3{font-size:22px;font-weight:700;margin:8px 0 6px}
+.card p{color:var(--gray);font-size:15px;margin-bottom:20px}
+.card .btn{padding:10px 22px;font-size:15px}
+
+/* node line */
+.nodes{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.node{display:flex;align-items:center;gap:8px;background:var(--soft);border-radius:980px;padding:8px 18px;font-size:15px;font-weight:600}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.dot.soon{background:#fff;border:2px solid var(--blue);width:7px;height:7px}
+.node span{color:var(--gray);font-weight:400;font-size:13px}
+
+/* tutorial list */
+.tuts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.tut{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;color:var(--ink);transition:box-shadow .2s,transform .2s}
+.tut:hover{text-decoration:none;box-shadow:0 10px 34px rgba(0,0,0,.08);transform:translateY(-2px)}
+.tut h3{font-size:20px;font-weight:700}
+.tut p{color:var(--gray);font-size:15px;margin-top:6px}
+.tut .go{color:var(--blue);font-size:15px;font-weight:600;margin-top:16px;display:inline-block}
+
+/* blog list */
+.post{display:block;padding:30px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.post:last-child{border-bottom:none}
+.post:hover{text-decoration:none}
+.post:hover h3{color:var(--blue)}
+.post .date{font-size:13px;color:var(--gray)}
+.post h3{font-size:26px;font-weight:700;letter-spacing:-.01em;margin:6px 0;transition:color .15s}
+.post p{color:var(--gray);font-size:16px;max-width:720px}
+
+/* article */
+article{max-width:720px;margin:0 auto;padding:72px 24px 40px}
+article .date{font-size:14px;color:var(--gray)}
+article h1{font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:12px 0 18px}
+article .lead{font-size:20px;color:var(--gray);margin-bottom:40px}
+article h2{font-size:26px;font-weight:700;margin:44px 0 14px}
+article p{font-size:17px;margin-bottom:18px;color:#1d1d1f}
+article ul,article ol{margin:0 0 18px 22px;font-size:17px;color:#1d1d1f}
+article li{margin-bottom:8px}
+article .callout{background:var(--soft);border-radius:18px;padding:24px 28px;margin:28px 0;font-size:16px}
+article .back{display:inline-block;margin-top:48px;font-weight:600}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:44px 0 56px;margin-top:24px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center}
+footer .fbrand{font-weight:700}
+footer a{color:var(--gray);font-size:14px}
+footer a:hover{color:var(--blue)}
+footer .copy{width:100%;color:var(--gray);font-size:13px;margin-top:8px}
+
+@media(max-width:640px){
+  .hero{padding:64px 20px 52px}
+  .hero h1{font-size:42px}
+  .hero .motto{font-size:20px}
+  .hero .dream{font-size:16px}
+  nav .links{gap:18px;font-size:13px}
+  h2.sec{font-size:28px}
+  section{padding:48px 0}
+  article{padding:48px 20px 32px}
+  article h1{font-size:32px}
+  .post h3{font-size:22px}
+}
